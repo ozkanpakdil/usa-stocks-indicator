@@ -26,6 +26,18 @@
     "Date Added": "11/21/2026"
   },
   {
+    "Company": "Crunchbase",
+    "Location HQ": "SF Bay Area",
+    "# Laid Off": "67",
+    "Date": "11/19/2026",
+    "Industry": "Sales",
+    "Source": "https://www.sfchronicle.com/tech/article/crunchbase-intel-tech-layoffs-22540532.php",
+    "Stage": "Series D",
+    "$ Raised (mm)": "$106",
+    "Country": "United States",
+    "Date Added": "11/23/2026"
+  },
+  {
     "Company": "Kuda",
     "Location HQ": "Lagos\nNon-U.S.",
     "# Laid Off": "40",
@@ -177,6 +189,18 @@
     "$ Raised (mm)": "$30",
     "Country": "United States",
     "Date Added": "11/20/2026"
+  },
+  {
+    "Company": "Intel",
+    "Location HQ": "SF Bay Area",
+    "# Laid Off": "57",
+    "Date": "11/15/2026",
+    "Industry": "Hardware",
+    "Source": "https://www.sfchronicle.com/tech/article/crunchbase-intel-tech-layoffs-22540532.php",
+    "Stage": "Post-IPO",
+    "$ Raised (mm)": "$12",
+    "Country": "United States",
+    "Date Added": "11/23/2026"
   },
   {
     "Company": "eToro",
@@ -4194,6 +4218,19 @@
     "$ Raised (mm)": "$2,100",
     "Country": "Sweden",
     "Date Added": "3/25/2026"
+  },
+  {
+    "Company": "Confluent",
+    "Location HQ": "SF Bay Area",
+    "# Laid Off": "800",
+    "Date": "3/20/2026",
+    "%": "20%",
+    "Industry": "Data",
+    "Source": "https://saasocalypse.com/analysis/ibm-confluent-acquisition-real-time-ai-layoffs",
+    "Stage": "Post-IPO",
+    "$ Raised (mm)": "$455",
+    "Country": "United States",
+    "Date Added": "11/23/2026"
   },
   {
     "Company": "Gemini",
@@ -12153,40 +12190,5 @@
     "Stage": "Acquired",
     "Country": "France",
     "Date Added": "6/26/2024"
-  },
-  {
-    "Company": "Flutterwave",
-    "Location HQ": "Lagos\nNon-U.S.",
-    "# Laid Off": "30",
-    "Date": "6/24/2024",
-    "%": "3%",
-    "Industry": "Finance",
-    "Source": "https://techcabal.com/2024/06/24/flutterwave-lays-off-3-of-its-workforce/",
-    "Stage": "Unknown",
-    "$ Raised (mm)": "$509",
-    "Country": "Nigeria",
-    "Date Added": "6/26/2024"
-  },
-  {
-    "Company": "Ginkgo Bioworks",
-    "Location HQ": "Boston",
-    "Date": "6/24/2024",
-    "Industry": "Healthcare",
-    "Source": "https://www.biospace.com/article/biospace-layoff-tracker-2023-athenex-shutters-facility-cuts-staff/",
-    "Stage": "Post-IPO",
-    "$ Raised (mm)": "$1,600",
-    "Country": "United States",
-    "Date Added": "6/19/2024"
-  },
-  {
-    "Company": "Trade Republic",
-    "Location HQ": "Berlin\nNon-U.S.",
-    "Date": "6/23/2024",
-    "Industry": "Finance",
-    "Source": "https://www.wiwo.de/finanzen/geldanlage/neobroker-trade-republic-schliesst-den-eigenen-kundenservice/29862010.html",
-    "Stage": "Unknown",
-    "$ Raised (mm)": "$1,300",
-    "Country": "Germany",
-    "Date Added": "6/23/2024"
   }
 ]

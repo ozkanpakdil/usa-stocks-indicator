@@ -29695,28 +29695,32 @@
     "type": "BUY",
     "issuer": "AXT INC",
     "amount": "50K–100K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "AXTI"
    },
    {
     "traded": "2026-09-24",
     "type": "SELL",
     "issuer": "ORACLE CORP",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "ORCL"
    },
    {
     "traded": "2026-09-24",
     "type": "SELL",
     "issuer": "SOUTHERN CO",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "SO"
    },
    {
     "traded": "2026-09-24",
     "type": "SELL",
     "issuer": "AON Pl.CF",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "AON"
    },
    {
     "traded": "2026-09-24",
@@ -29730,77 +29734,88 @@
     "type": "SELL",
     "issuer": "XYLEM INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "XYL"
    },
    {
     "traded": "2026-09-24",
     "type": "SELL",
     "issuer": "SHERWIN-WILLIAMS CO",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "SHW"
    },
    {
     "traded": "2026-09-24",
     "type": "SELL",
     "issuer": "API GROUP CORP",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "APG"
    },
    {
     "traded": "2026-09-24",
     "type": "SELL",
     "issuer": "INTUIT",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "INTU"
    },
    {
     "traded": "2026-01-24",
     "type": "SELL",
     "issuer": "CROWN CASTLE INC REIT",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "CCI"
    },
    {
     "traded": "2026-09-24",
     "type": "SELL",
     "issuer": "NEWMONT CORP",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "NEM"
    },
    {
     "traded": "2026-09-24",
     "type": "SELL",
     "issuer": "GE AEROSPACE",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "GE"
    },
    {
     "traded": "2026-09-24",
     "type": "SELL",
     "issuer": "PROGRESSIVE CORP OH",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "PGR"
    },
    {
     "traded": "2026-09-24",
     "type": "SELL",
     "issuer": "NIKE INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "NKE"
    },
    {
     "traded": "2026-01-24",
     "type": "SELL",
     "issuer": "NiSOURCE INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "NI"
    },
    {
     "traded": "2026-01-24",
     "type": "SELL",
     "issuer": "WEC ENERGY GROUP INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "WEC"
    },
    {
     "traded": "2026-09-24",
@@ -29814,35 +29829,40 @@
     "type": "SELL",
     "issuer": "CORE & MAIN INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "CNM"
    },
    {
     "traded": "2026-09-24",
     "type": "SELL",
     "issuer": "BUILDERS FIRSTSOURCE INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "BLDR"
    },
    {
     "traded": "2026-09-24",
     "type": "SELL",
     "issuer": "OMNICOM GROUP INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "OMC"
    },
    {
     "traded": "2026-09-24",
     "type": "SELL",
     "issuer": "COLGATE PALMOLIVE CO",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "CL"
    },
    {
     "traded": "2026-09-24",
     "type": "SELL",
     "issuer": "VONTIER CORP",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "VNT"
    },
    {
     "traded": "2026-09-24",
@@ -29856,7 +29876,8 @@
     "type": "SELL",
     "issuer": "ROYAL CARIBBEAN",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "RCL"
    },
    {
     "traded": "2026-09-24",
@@ -31239,5 +31260,196 @@
     "ocr": false
    }
   ]
+ },
+ "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf": {
+  "version": 3,
+  "txs": [
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "Arthur Ventures V, LP",
+    "amount": "1M–5M",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "Hudu Technologies, Inc",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "Northteq",
+    "amount": "50K–100K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "recordkeeper)",
+    "amount": "100K–250K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "RFX Solutions, Inc (software)",
+    "amount": "50K–100K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "Senior Sign (software)",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "Sliced Health Inc (revenue software)",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "Steppingblock, Inc (data and analytics software)",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "zizzi holding company, inc. (ICHRA administration)",
+    "amount": "50K–100K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "Zum Rails Inc (payment software)",
+    "amount": "50K–100K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "Civic Plus Holdings",
+    "amount": "50K–100K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "Circadian Risk, Inc",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "Office Puzzle Holdings, Inc",
+    "amount": "100K–250K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "Opterrix Group, Inc",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "Pearly Holdings, Inc",
+    "amount": "100K–250K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-23",
+    "type": "SELL",
+    "issuer": "Aqua Platform, Inc",
+    "amount": "50K–100K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-24",
+    "type": "SELL",
+    "issuer": "Arthur Ventures Growth IV, LP",
+    "amount": "1M–5M",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-24",
+    "type": "SELL",
+    "issuer": "software)",
+    "amount": "100K–250K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-24",
+    "type": "SELL",
+    "issuer": "CertifID, Inc. (wire fraud security solution)",
+    "amount": "250K–500K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-24",
+    "type": "SELL",
+    "issuer": "software)",
+    "amount": "50K–100K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-24",
+    "type": "SELL",
+    "issuer": "Nucleus Security, Inc. (risk management software)",
+    "amount": "100K–250K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-24",
+    "type": "SELL",
+    "issuer": "software)",
+    "amount": "100K–250K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-24",
+    "type": "SELL",
+    "issuer": "configuration manager)",
+    "amount": "100K–250K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-24",
+    "type": "SELL",
+    "issuer": "whitelisting software)",
+    "amount": "250K–500K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-24",
+    "type": "SELL",
+    "issuer": "management software)",
+    "amount": "100K–250K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-07-24",
+    "type": "SELL",
+    "issuer": "Office Puzzle Holdings, Inc",
+    "amount": "100K–250K",
+    "ocr": false
+   }
+  ]
+ },
+ "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C3A67886D03C683985258EBB00331765/$FILE/Douglas-J-Burgum-08.31.2026-278T.pdf": {
+  "version": 3,
+  "txs": []
  }
 }
