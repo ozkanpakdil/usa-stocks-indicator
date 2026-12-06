@@ -29884,7 +29884,8 @@
     "type": "SELL",
     "issuer": "PINTEREST INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "PINS"
    },
    {
     "traded": "2026-09-24",
@@ -29898,7 +29899,8 @@
     "type": "SELL",
     "issuer": "ZILLOW GROUP INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "Z"
    },
    {
     "traded": "2026-09-24",
@@ -29912,7 +29914,8 @@
     "type": "SELL",
     "issuer": "THE CIGNA GROUP",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "CI"
    },
    {
     "traded": "2026-09-24",
@@ -29926,7 +29929,8 @@
     "type": "SELL",
     "issuer": "CONSTELLATION ENERGY COR",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "CEG"
    },
    {
     "traded": "2026-09-24",
@@ -29940,14 +29944,16 @@
     "type": "BUY",
     "issuer": "PINNACLE WEST CAP CORP",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "PNW"
    },
    {
     "traded": "2026-09-24",
     "type": "BUY",
     "issuer": "DUKE ENERGY CORP",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "DUK"
    },
    {
     "traded": "2026-01-24",
@@ -29975,28 +29981,32 @@
     "type": "BUY",
     "issuer": "SUNBELT RENTALS HLDGS IN",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "SUNB"
    },
    {
     "traded": "2026-01-24",
     "type": "BUY",
     "issuer": "BAKER HUGHES CO",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "BKR"
    },
    {
     "traded": "2026-01-24",
     "type": "BUY",
     "issuer": "PARKER-HANNIFIN CORP",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "PH"
    },
    {
     "traded": "2026-01-24",
     "type": "BUY",
     "issuer": "BERKSHIRE HATHAWAY",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "BRK-A"
    },
    {
     "traded": "2026-01-24",
@@ -30010,21 +30020,24 @@
     "type": "BUY",
     "issuer": "PERFORMANCE FOOD GROUP",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "PFGC"
    },
    {
     "traded": "2026-01-24",
     "type": "BUY",
     "issuer": "CMS ENERGY CORP",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "CMS"
    },
    {
     "traded": "2026-01-24",
     "type": "BUY",
     "issuer": "SYNOPSYS INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "SNPS"
    },
    {
     "traded": "2026-01-24",
@@ -31451,5 +31464,930 @@
  "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C3A67886D03C683985258EBB00331765/$FILE/Douglas-J-Burgum-08.31.2026-278T.pdf": {
   "version": 3,
   "txs": []
+ },
+ "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf": {
+  "version": 3,
+  "txs": [
+   {
+    "traded": "2026-10-07",
+    "type": "SELL",
+    "issuer": "Apple, Inc",
+    "ticker": "AAPL",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-07",
+    "type": "SELL",
+    "issuer": "Exxon Mobil Corp",
+    "ticker": "XOM",
+    "amount": "100K–250K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-07",
+    "type": "SELL",
+    "issuer": "EPD",
+    "ticker": "EPD",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-09-28",
+    "type": "SELL",
+    "issuer": "Vivmark Residential REIT",
+    "amount": "15K–50K",
+    "ocr": false
+   }
+  ]
+ },
+ "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf": {
+  "version": 3,
+  "txs": [
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Accenture",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Advanced Micro Devices",
+    "amount": "50K–100K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Alphabet, Inc",
+    "amount": "100K–250K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Amazon",
+    "amount": "100K–250K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "American Express",
+    "amount": "500K–1M",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Amphenol Corp CL-A (New)",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Analog Devices, Inc",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "APA Corp",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Apple, Inc",
+    "amount": "250K–500K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Applied Materials Inc",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Arista Networks, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "AT&T",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Autodesk, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Axon Enterprise Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Baker Hughes Co",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Bank of America",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Blackrock Funding, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Blackstone Group, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Boeing Co",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Broadcom, Inc",
+    "amount": "50K–100K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Cadence Design Systems Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Capital One",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Charles Schwab Corporation",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Charter Communications, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Chevron Corp",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Cintas Corporation",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Cisco Systems",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "CitiGroup",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "CME Investment Group",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Cognizant Technology Solutions Corp Class A",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Comcast Corporation Class A Voting",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "ConocoPhillips",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Corning Incorporated",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Corpay",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Crowdstrike Holdings Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Devon Energy Corporation (New)",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Eaton Corp PLC",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Emerson Electric Co",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "EOG Resources Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "EPAM Systems, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "EQT Corporation",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Exxon Mobil Corp",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "F5, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Fiserv",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Fortinet, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Fortive Corporation",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Freeport-McMoran Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "General Dynamics Corp",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Halliburton Co",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Hewlett Packard Enterprise Co",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Honeywell Intl. Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Howmet Aerospace Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Hubbell Incorporated",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Intel Corp",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Intercontinental Exchange Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Intl Business Machines Corp",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Intuit Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "JP Morgan Chase",
+    "amount": "50K–100K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Keysight Technologies, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Kinder Morgan Inc. Class P",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "KKR & Co., Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "KLA Corp",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "L3 Harris",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "LAM Research Corporation",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Lockheed Martin",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Marathon Petroleum",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Marvell Technology, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Mastercard",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "META Platforms, Inc",
+    "amount": "50K–100K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Microchip Technology, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Micron Technology, Inc",
+    "amount": "50K–100K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Microsoft",
+    "amount": "250K–500K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Monolithic Power Systems, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Moody's Corporation",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Morgan Stanley",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Motorola Solutions Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "MSCI",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Nasdaq, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "NETAPP, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Newmont Corp",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Northern Trust",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Northrup Grumman Corp",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Nvidia Corp",
+    "amount": "250K–500K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "NXP Semiconductor",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Oneok Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Oracle Corp",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Palantir",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Palo Alto Networks Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Paypal",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Phillips 66",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Qualcomm, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Rockwell Automation Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Roper Technologies Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "RTX Corp",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "S&P Global",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Salesforce, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "SBA Communications Corporation",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "ServiceNow Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "State Street Corporation",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Steel Dynamics, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Super Micro Computer, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Synchrony Financial",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Synopsys Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Sysco Corporation",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Targa Resources Corp",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Teledyne Technologies Incorporated",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Texas Instruments Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "The Williams Companies, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "T-Mobile US, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Transdigm Group Incorporated",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Valero Energy Corp",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Verisign, Inc",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Verizon Communications",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Visa Inc",
+    "amount": "15K–50K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-21",
+    "type": "SELL",
+    "issuer": "Wells Fargo",
+    "amount": "15K–50K",
+    "ocr": false
+   }
+  ]
+ },
+ "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf": {
+  "version": 3,
+  "txs": [
+   {
+    "traded": "2026-09-24",
+    "type": "SELL",
+    "issuer": "META",
+    "ticker": "META",
+    "amount": "500K–1M",
+    "ocr": false
+   },
+   {
+    "traded": "2026-09-24",
+    "type": "SELL",
+    "issuer": "META",
+    "ticker": "META",
+    "amount": "5M–25M",
+    "ocr": false
+   }
+  ]
+ },
+ "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf": {
+  "version": 3,
+  "txs": [
+   {
+    "traded": "2026-10-01",
+    "type": "BUY",
+    "issuer": "iShares National Muni Bond ETF",
+    "ticker": "MUB",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-09-30",
+    "type": "SELL",
+    "issuer": "Shares",
+    "ticker": "VTEB",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-09-30",
+    "type": "BUY",
+    "issuer": "iShares National Muni Bond ETF",
+    "ticker": "MUB",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-06",
+    "type": "SELL",
+    "issuer": "Shares",
+    "ticker": "VTEB",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-10-06",
+    "type": "BUY",
+    "issuer": "iShares National Muni Bond ETF",
+    "ticker": "MUB",
+    "amount": "1K–15K",
+    "ocr": false
+   }
+  ]
+ },
+ "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B635410EE6E3F5B85258EC400333105/$FILE/Scott-A-Kupor-10.19.2026-278T.pdf": {
+  "version": 3,
+  "txs": [
+   {
+    "traded": "2026-10-16",
+    "type": "SELL",
+    "issuer": "Okta, Inc",
+    "ticker": "OKTA",
+    "amount": "250K–500K",
+    "ocr": false
+   }
+  ]
  }
 }
