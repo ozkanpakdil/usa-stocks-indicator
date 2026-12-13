@@ -30044,35 +30044,40 @@
     "type": "BUY",
     "issuer": "YUM BRANDS INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "YUM"
    },
    {
     "traded": "2026-01-10",
     "type": "SELL",
     "issuer": "BOEING CO",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "BA"
    },
    {
     "traded": "2026-01-10",
     "type": "SELL",
     "issuer": "PPL CORP",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "PPL"
    },
    {
     "traded": "2026-09-10",
     "type": "SELL",
     "issuer": "CADENCE DESIGN SYS INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "CDNS"
    },
    {
     "traded": "2026-01-10",
     "type": "SELL",
     "issuer": "MSCI INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "MSCI"
    },
    {
     "traded": "2026-01-10",
@@ -30100,35 +30105,40 @@
     "type": "SELL",
     "issuer": "LENNOX INTL INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "LII"
    },
    {
     "traded": "2026-01-10",
     "type": "SELL",
     "issuer": "ALNYLAM PHARMACEUTICALS",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "ALNY"
    },
    {
     "traded": "2026-01-10",
     "type": "SELL",
     "issuer": "UBER TECHNOLOGIES INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "UBER"
    },
    {
     "traded": "2026-01-10",
     "type": "BUY",
     "issuer": "TESLA INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "TSLA"
    },
    {
     "traded": "2026-01-10",
     "type": "BUY",
     "issuer": "FISERV INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "FISV"
    },
    {
     "traded": "2026-01-10",
@@ -32386,6 +32396,43 @@
     "issuer": "Okta, Inc",
     "ticker": "OKTA",
     "amount": "250K–500K",
+    "ocr": false
+   }
+  ]
+ },
+ "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf": {
+  "version": 3,
+  "txs": [
+   {
+    "traded": "2026-09-14",
+    "type": "SELL",
+    "issuer": "The Home Depot, Inc",
+    "ticker": "HD",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-09-14",
+    "type": "BUY",
+    "issuer": "O'Reilly Automotive",
+    "ticker": "ORLY",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-09-14",
+    "type": "SELL",
+    "issuer": "The Home Depot, Inc",
+    "ticker": "HD",
+    "amount": "1K–15K",
+    "ocr": false
+   },
+   {
+    "traded": "2026-09-14",
+    "type": "BUY",
+    "issuer": "O'Reilly Automotive",
+    "ticker": "ORLY",
+    "amount": "1K–15K",
     "ocr": false
    }
   ]

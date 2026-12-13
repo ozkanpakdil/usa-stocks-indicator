@@ -1,5 +1,85 @@
 [
   {
+    "Company": "Spotify",
+    "Location HQ": "Stockholm\nNon-U.S.",
+    "# Laid Off": "400",
+    "Date": "12/9/2026",
+    "%": "5%",
+    "Industry": "Media",
+    "Source": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/",
+    "Stage": "Post-IPO",
+    "$ Raised (mm)": "$2,100",
+    "Country": "Sweden",
+    "Date Added": "12/9/2026"
+  },
+  {
+    "Company": "Magic Leap",
+    "Location HQ": "Miami",
+    "# Laid Off": "350",
+    "Date": "12/7/2026",
+    "Industry": "Consumer",
+    "Source": "https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters",
+    "Stage": "Series E",
+    "$ Raised (mm)": "$4,100",
+    "Country": "United States",
+    "Date Added": "12/9/2026"
+  },
+  {
+    "Company": "Miro",
+    "Location HQ": "SF Bay Area",
+    "Date": "12/7/2026",
+    "Industry": "Other",
+    "Source": "https://miro.com/blog/important-update-miro-team/",
+    "Stage": "Acquired",
+    "$ Raised (mm)": "$476",
+    "Country": "United States",
+    "Date Added": "12/9/2026"
+  },
+  {
+    "Company": "Anything",
+    "Location HQ": "SF Bay Area",
+    "Date": "12/6/2026",
+    "%": "100%",
+    "Industry": "Product",
+    "Source": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "Stage": "Series A",
+    "$ Raised (mm)": "$19",
+    "Country": "United States",
+    "Date Added": "12/9/2026"
+  },
+  {
+    "Company": "Scale AI",
+    "Location HQ": "SF Bay Area",
+    "Date": "12/4/2026",
+    "Industry": "Data",
+    "Source": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
+    "Stage": "Series E",
+    "$ Raised (mm)": "$602",
+    "Country": "United States",
+    "Date Added": "12/6/2026"
+  },
+  {
+    "Company": "ASML",
+    "Location HQ": "Veldhoven\nNon-U.S.",
+    "# Laid Off": "441",
+    "Date": "12/3/2026",
+    "Industry": "Hardware",
+    "Source": "https://www.thestar.com.my/tech/tech-news/2026/12/04/asml-to-cut-441-jobs-dutch-tech-unit-not-1300-as-was-earlier-announced",
+    "Stage": "Post-IPO",
+    "Country": "Netherlands",
+    "Date Added": "12/6/2026"
+  },
+  {
+    "Company": "TechCrunch",
+    "Location HQ": "SF Bay Area",
+    "Date": "12/3/2026",
+    "Industry": "Media",
+    "Source": "https://talkingbiznews.com/media-news/editor-ayer-among-the-techcrunch-layoffs/",
+    "Stage": "Acquired",
+    "Country": "United States",
+    "Date Added": "12/6/2026"
+  },
+  {
     "Company": "Playtika",
     "Location HQ": "Tel Aviv\nNon-U.S.",
     "# Laid Off": "375",
@@ -23,6 +103,55 @@
     "$ Raised (mm)": "$1,200",
     "Country": "United States",
     "Date Added": "12/2/2026"
+  },
+  {
+    "Company": "Spinny",
+    "Location HQ": "Gurugram\nNon-U.S.",
+    "# Laid Off": "50",
+    "Date": "12/2/2026",
+    "%": "22%",
+    "Industry": "Transportation",
+    "Source": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/",
+    "Stage": "Series E",
+    "$ Raised (mm)": "$513",
+    "Country": "India",
+    "Date Added": "12/6/2026"
+  },
+  {
+    "Company": "Business Insider",
+    "Location HQ": "New York City",
+    "Date": "12/2/2026",
+    "%": "25%",
+    "Industry": "Media",
+    "Source": "https://www.thewrap.com/media-platforms/journalism/business-insider-layoffs-christian-baesler-restructuring/",
+    "Stage": "Acquired",
+    "$ Raised (mm)": "$56",
+    "Country": "United States",
+    "Date Added": "12/6/2026"
+  },
+  {
+    "Company": "FiscalNote",
+    "Location HQ": "Washington D.C.",
+    "Date": "12/2/2026",
+    "%": "17%",
+    "Industry": "Media",
+    "Source": "https://www.sec.gov/Archives/edgar/data/1823466/000119312526488322/d200007d8k.htm",
+    "Stage": "Series D",
+    "$ Raised (mm)": "$50",
+    "Country": "United States",
+    "Date Added": "12/6/2026"
+  },
+  {
+    "Company": "Knightscope",
+    "Location HQ": "SF Bay Area",
+    "Date": "12/2/2026",
+    "%": "35%",
+    "Industry": "Hardware",
+    "Source": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926133853/kscp-20261130x8k.htm",
+    "Stage": "Post-IPO",
+    "$ Raised (mm)": "$107",
+    "Country": "United States",
+    "Date Added": "12/6/2026"
   },
   {
     "Company": "Cisco",
@@ -95,6 +224,18 @@
     "$ Raised (mm)": "$986",
     "Country": "United States",
     "Date Added": "11/30/2026"
+  },
+  {
+    "Company": "Teads",
+    "Location HQ": "New York City",
+    "Date": "11/30/2026",
+    "%": "17%",
+    "Industry": "Marketing",
+    "Source": "https://www.sec.gov/Archives/edgar/data/1454938/000145493826000081/tead-20261130.htm",
+    "Stage": "Acquired",
+    "$ Raised (mm)": "$123",
+    "Country": "United States",
+    "Date Added": "12/6/2026"
   },
   {
     "Company": "Rocket",
@@ -1505,6 +1646,16 @@
     "Date Added": "9/2/2026"
   },
   {
+    "Company": "Bitvavo",
+    "Location HQ": "Amsterdam\nNon-U.S.",
+    "Date": "9/2/2026",
+    "Industry": "Crypto",
+    "Source": "https://bitvavo.com/en/news/bitvavo-restructures",
+    "Stage": "Unknown",
+    "Country": "Netherlands",
+    "Date Added": "12/6/2026"
+  },
+  {
     "Company": "Bizzabo",
     "Location HQ": "New York City",
     "Date": "9/2/2026",
@@ -1947,6 +2098,16 @@
     "$ Raised (mm)": "$1,500",
     "Country": "Germany",
     "Date Added": "8/18/2026"
+  },
+  {
+    "Company": "Dinii",
+    "Location HQ": "Tokyo\nNon-U.S.",
+    "Date": "8/6/2026",
+    "Industry": "Food",
+    "Source": "https://note.com/maochil/n/n82d307fe2264",
+    "Stage": "Series B",
+    "Country": "Japan",
+    "Date Added": "12/6/2026"
   },
   {
     "Company": "Etsy",
@@ -4577,6 +4738,19 @@
     "$ Raised (mm)": "$12,900",
     "Country": "India",
     "Date Added": "3/7/2026"
+  },
+  {
+    "Company": "FiscalNote",
+    "Location HQ": "Washington D.C.",
+    "# Laid Off": "110",
+    "Date": "3/6/2026",
+    "%": "25%",
+    "Industry": "Media",
+    "Source": "https://hoodline.com/2026/03/fiscalnote-axes-110-jobs-in-d-c-as-ai-shakeup-hits-home/",
+    "Stage": "Series D",
+    "$ Raised (mm)": "$50",
+    "Country": "United States",
+    "Date Added": "12/6/2026"
   },
   {
     "Company": "SSense",
@@ -12009,183 +12183,5 @@
     "$ Raised (mm)": "$325",
     "Country": "United States",
     "Date Added": "7/18/2024"
-  },
-  {
-    "Company": "EverC",
-    "Location HQ": "Tel Aviv\nNon-U.S.",
-    "# Laid Off": "16",
-    "Date": "7/17/2024",
-    "%": "10%",
-    "Industry": "Security",
-    "Source": "https://www.calcalistech.com/ctechnews/article/bjrddqr00r",
-    "Stage": "Unknown",
-    "$ Raised (mm)": "$61",
-    "Country": "Israel",
-    "Date Added": "7/18/2024"
-  },
-  {
-    "Company": "Lex",
-    "Location HQ": "New York City",
-    "Date": "7/17/2024",
-    "Industry": "Consumer",
-    "Source": "https://www.businessinsider.com/queer-social-network-lex-lays-off-staff-growth-startup-dating-2024-7",
-    "Stage": "Seed",
-    "$ Raised (mm)": "$7",
-    "Country": "United States",
-    "Date Added": "7/18/2024"
-  },
-  {
-    "Company": "ON",
-    "Location HQ": "SF Bay Area",
-    "# Laid Off": "60",
-    "Date": "7/16/2024",
-    "%": "100%",
-    "Industry": "Retail",
-    "Source": "https://venturebeat.com/games/on-enterprise-ai-startup-ceo-resigns-staff-laid-off-after-11m-in-cash-goes-missing/",
-    "Stage": "Unknown",
-    "$ Raised (mm)": "$81",
-    "Country": "United States",
-    "Date Added": "7/17/2024"
-  },
-  {
-    "Company": "Kaspersky",
-    "Location HQ": "Boston",
-    "Date": "7/16/2024",
-    "Industry": "Security",
-    "Source": "https://techcrunch.com/2024/07/16/kaspersky-to-shut-down-us-operations-lay-off-employees-after-us-government-ban/",
-    "Stage": "Private Equity",
-    "Country": "United States",
-    "Date Added": "7/17/2024"
-  },
-  {
-    "Company": "Unbounce",
-    "Location HQ": "Vancouver\nNon-U.S.",
-    "Date": "7/16/2024",
-    "Industry": "Marketing",
-    "Source": "https://docs.google.com/spreadsheets/d/15LG7GR8xg316I-Iy2NNJRNOK_gFL7cj_xycaeQQPrpI/edit?gid=1516705010#gid=1516705010",
-    "Stage": "Acquired",
-    "$ Raised (mm)": "$39",
-    "Country": "Canada",
-    "Date Added": "7/25/2024"
-  },
-  {
-    "Company": "SolarEdge",
-    "Location HQ": "Tel Aviv\nNon-U.S.",
-    "# Laid Off": "400",
-    "Date": "7/15/2024",
-    "Industry": "Energy",
-    "Source": "https://www.reuters.com/business/energy/solaredge-technologies-lay-off-400-employees-2024-07-15/",
-    "Stage": "Post-IPO",
-    "$ Raised (mm)": "$155",
-    "Country": "Israel",
-    "Date Added": "7/16/2024"
-  },
-  {
-    "Company": "Salesforce",
-    "Location HQ": "SF Bay Area",
-    "# Laid Off": "300",
-    "Date": "7/15/2024",
-    "Industry": "Sales",
-    "Source": "https://www.bloomberg.com/news/articles/2024-07-15/salesforce-cuts-about-300-jobs-in-latest-sign-of-tech-austerity",
-    "Stage": "Post-IPO",
-    "$ Raised (mm)": "$65",
-    "Country": "United States",
-    "Date Added": "7/15/2024"
-  },
-  {
-    "Company": "Spotify",
-    "Location HQ": "Stockholm\nNon-U.S.",
-    "# Laid Off": "40",
-    "Date": "7/15/2024",
-    "Industry": "Media",
-    "Source": "https://adage.com/article/digital-marketing-ad-tech-news/spotify-focus-smaller-clients-programmatic-ad-tech-includes-40-layoffs/2569771",
-    "Stage": "Post-IPO",
-    "$ Raised (mm)": "$2,100",
-    "Country": "Sweden",
-    "Date Added": "7/16/2024"
-  },
-  {
-    "Company": "SadaPay",
-    "Location HQ": "Islamabad\nNon-U.S.",
-    "Date": "7/12/2024",
-    "%": "30%",
-    "Industry": "Finance",
-    "Source": "https://www.crowdfundinsider.com/2024/07/227287-fintech-sadapay-has-reportedly-announced-layoffs-while-citing-cost-cutting-measures-after-acquisition-equity-injection/",
-    "Stage": "Acquired",
-    "$ Raised (mm)": "$20",
-    "Country": "Pakistan",
-    "Date Added": "7/16/2024"
-  },
-  {
-    "Company": "MoxiWorks",
-    "Location HQ": "Seattle",
-    "Date": "7/11/2024",
-    "Industry": "Real Estate",
-    "Source": "https://www.inman.com/2024/07/11/moxiworks-laying-off-employees-1-month-after-replacing-ceo/",
-    "Stage": "Private Equity",
-    "Country": "United States",
-    "Date Added": "7/16/2024"
-  },
-  {
-    "Company": "Intuit",
-    "Location HQ": "SF Bay Area",
-    "# Laid Off": "1800",
-    "Date": "7/10/2024",
-    "%": "10%",
-    "Industry": "Finance",
-    "Source": "https://www.bloomberg.com/news/articles/2024-07-10/intuit-to-cull-10-of-employees-in-latest-round-of-tech-layoffs",
-    "Stage": "Post-IPO",
-    "$ Raised (mm)": "$18",
-    "Country": "United States",
-    "Date Added": "7/10/2024"
-  },
-  {
-    "Company": "Redbox",
-    "Location HQ": "Chicago",
-    "# Laid Off": "1000",
-    "Date": "7/10/2024",
-    "%": "100%",
-    "Industry": "Media",
-    "Source": "https://www.wsj.com/articles/redbox-owner-to-shut-down-kiosk-business-in-bankruptcy-f0cada8d",
-    "Stage": "Acquired",
-    "$ Raised (mm)": "$51",
-    "Country": "United States",
-    "Date Added": "7/22/2024"
-  },
-  {
-    "Company": "CyberProof",
-    "Location HQ": "Los Angeles",
-    "Date": "7/10/2024",
-    "%": "7%",
-    "Industry": "Security",
-    "Source": "https://www.calcalistech.com/ctechnews/article/h1nrv0odr",
-    "Stage": "Subsidiary",
-    "Country": "United States",
-    "Date Added": "7/11/2024"
-  },
-  {
-    "Company": "UIPath",
-    "Location HQ": "New York City",
-    "# Laid Off": "420",
-    "Date": "7/9/2024",
-    "%": "10%",
-    "Industry": "Other",
-    "Source": "https://www.cnbc.com/2024/07/09/uipath-layoffs-company-to-cut-10percent-of-workforce.html",
-    "Stage": "Post-IPO",
-    "$ Raised (mm)": "$2,000",
-    "Country": "United States",
-    "Date Added": "7/10/2024"
-  },
-  {
-    "Company": "UKG",
-    "Location HQ": "Boston",
-    "# Laid Off": "2200",
-    "Date": "7/3/2024",
-    "%": "14%",
-    "Industry": "HR",
-    "Source": "https://www.bizjournals.com/boston/news/2024/07/03/ukg-cuts-14-of-its-workforce.html",
-    "Stage": "Unknown",
-    "Country": "United States",
-    "Date Added": "7/3/2024"
   }
 ]
