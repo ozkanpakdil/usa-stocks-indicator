@@ -1,5 +1,78 @@
 [
   {
+    "Company": "Beyond Meat",
+    "Location HQ": "Los Angeles",
+    "# Laid Off": "38",
+    "Date": "12/18/2026",
+    "%": "7%",
+    "Industry": "Food",
+    "Source": "https://agfundernews.com/beyond-meat-founder-ethan-brown-exits-ceo-role-company-cuts-7-of-workforce",
+    "Stage": "Post-IPO",
+    "$ Raised (mm)": "$122",
+    "Country": "United States",
+    "Date Added": "12/19/2026"
+  },
+  {
+    "Company": "PowerSchool",
+    "Location HQ": "Sacramento",
+    "Date": "12/16/2026",
+    "Industry": "Education",
+    "Source": "https://marketbrief.edweek.org/strategy-operations/powerschools-latest-restructuring-brings-more-layoffs-under-bain-capital/2026/12",
+    "Stage": "Acquired",
+    "$ Raised (mm)": "$31",
+    "Country": "United States",
+    "Date Added": "12/19/2026"
+  },
+  {
+    "Company": "Sitch",
+    "Location HQ": "New York City",
+    "Date": "12/16/2026",
+    "%": "100%",
+    "Industry": "Consumer",
+    "Source": "https://www.businessinsider.com/ai-matchmaking-dating-app-sitch-shutting-down-a16z-2026-12",
+    "Stage": "Seed",
+    "$ Raised (mm)": "$9",
+    "Country": "United States",
+    "Date Added": "12/19/2026"
+  },
+  {
+    "Company": "Vanta",
+    "Location HQ": "SF Bay Area",
+    "Date": "12/15/2026",
+    "%": "16%",
+    "Industry": "Security",
+    "Source": "https://www.vanta.com/changes-to-vantas-team",
+    "Stage": "Series D",
+    "$ Raised (mm)": "$516",
+    "Country": "United States",
+    "Date Added": "12/15/2026"
+  },
+  {
+    "Company": "Radial",
+    "Location HQ": "New York City",
+    "# Laid Off": "80",
+    "Date": "12/14/2026",
+    "Industry": "Healthcare",
+    "Source": "https://bhbusiness.com/2026/12/15/radial-lays-off-dozens-4-months-after-mindful-health-solutions-acquisition/",
+    "Stage": "Series A",
+    "$ Raised (mm)": "$61",
+    "Country": "United States",
+    "Date Added": "12/19/2026"
+  },
+  {
+    "Company": "PushPress",
+    "Location HQ": "SF Bay Area",
+    "# Laid Off": "36",
+    "Date": "12/12/2026",
+    "%": "30%",
+    "Industry": "Fitness",
+    "Source": "https://www.pushpress.com/blog/an-important-update-about-our-team",
+    "Stage": "Series B",
+    "$ Raised (mm)": "$31",
+    "Country": "United States",
+    "Date Added": "12/14/2026"
+  },
+  {
     "Company": "Spotify",
     "Location HQ": "Stockholm\nNon-U.S.",
     "# Laid Off": "400",
@@ -11,6 +84,30 @@
     "$ Raised (mm)": "$2,100",
     "Country": "Sweden",
     "Date Added": "12/9/2026"
+  },
+  {
+    "Company": "Moon Active",
+    "Location HQ": "Tel Aviv\nNon-U.S.",
+    "# Laid Off": "200",
+    "Date": "12/9/2026",
+    "%": "10%",
+    "Industry": "Consumer",
+    "Source": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm",
+    "Stage": "Unknown",
+    "$ Raised (mm)": "$425",
+    "Country": "Israel",
+    "Date Added": "12/14/2026"
+  },
+  {
+    "Company": "IBM",
+    "Location HQ": "San Jose\nNon-U.S.",
+    "# Laid Off": "230",
+    "Date": "12/8/2026",
+    "Industry": "Hardware",
+    "Source": "https://observador.cr/ibm-despide-230-personas-de-dos-unidades-de-negocio-en-costa-rica/",
+    "Stage": "Post-IPO",
+    "Country": "Costa Rica",
+    "Date Added": "12/14/2026"
   },
   {
     "Company": "Magic Leap",
@@ -46,6 +143,19 @@
     "$ Raised (mm)": "$19",
     "Country": "United States",
     "Date Added": "12/9/2026"
+  },
+  {
+    "Company": "Vertex",
+    "Location HQ": "Philadelphia",
+    "# Laid Off": "140",
+    "Date": "12/4/2026",
+    "%": "8%",
+    "Industry": "Finance",
+    "Source": "https://www.sec.gov/Archives/edgar/data/1806837/000110465926136251/verx-20261204x8k.htm",
+    "Stage": "Post-IPO",
+    "$ Raised (mm)": "$345",
+    "Country": "United States",
+    "Date Added": "12/14/2026"
   },
   {
     "Company": "Scale AI",
@@ -272,6 +382,17 @@
     "$ Raised (mm)": "$3,600",
     "Country": "India",
     "Date Added": "11/29/2026"
+  },
+  {
+    "Company": "74Software",
+    "Location HQ": "Annecy\nNon-U.S.",
+    "# Laid Off": "350",
+    "Date": "11/26/2026",
+    "Industry": "Other",
+    "Source": "https://www.globenewswire.com/fr/news-release/2026/11/26/3410673/0/fr/74software-annonce-un-projet-de-mesures-d-optimisation-pour-accompagner-la-transformation-de-sbs.html",
+    "Stage": "Post-IPO",
+    "Country": "France",
+    "Date Added": "12/14/2026"
   },
   {
     "Company": "ECAM",
@@ -664,6 +785,19 @@
     "Date Added": "11/14/2026"
   },
   {
+    "Company": "Tripadvisor",
+    "Location HQ": "Boston",
+    "# Laid Off": "275",
+    "Date": "11/9/2026",
+    "%": "17%",
+    "Industry": "Travel",
+    "Source": "https://www.bostonglobe.com/2026/11/09/business/tripadvisor-ceo-departure-matt-goldberg/",
+    "Stage": "Post-IPO",
+    "$ Raised (mm)": "$3",
+    "Country": "United States",
+    "Date Added": "12/19/2026"
+  },
+  {
     "Company": "Tastewise",
     "Location HQ": "New York City",
     "# Laid Off": "100",
@@ -1000,6 +1134,17 @@
     "$ Raised (mm)": "$155",
     "Country": "Israel",
     "Date Added": "10/27/2026"
+  },
+  {
+    "Company": "Instacart",
+    "Location HQ": "SF Bay Area",
+    "Date": "10/26/2026",
+    "Industry": "Food",
+    "Source": "https://www.bloomberg.com/news/articles/2026-10-26/instacart-to-wind-down-smart-cart-business-amid-sale-talks",
+    "Stage": "Post-IPO",
+    "$ Raised (mm)": "$2,900",
+    "Country": "United States",
+    "Date Added": "12/19/2026"
   },
   {
     "Company": "Loop",
@@ -1749,6 +1894,18 @@
     "$ Raised (mm)": "$8,100",
     "Country": "United States",
     "Date Added": "8/31/2026"
+  },
+  {
+    "Company": "Bitsmedia",
+    "Location HQ": "Singapore\nNon-U.S.",
+    "# Laid Off": "21",
+    "Date": "8/31/2026",
+    "Industry": "Other",
+    "Source": "https://www.techinasia.com/gobibacked-bitsmedia-lays-21-employees",
+    "Stage": "Series A",
+    "$ Raised (mm)": "$20",
+    "Country": "Singapore",
+    "Date Added": "12/14/2026"
   },
   {
     "Company": "Satvacart",
@@ -12025,163 +12182,5 @@
     "Stage": "Post-IPO",
     "Country": "United States",
     "Date Added": "8/1/2024"
-  },
-  {
-    "Company": "NerdWallet",
-    "Location HQ": "SF Bay Area",
-    "Date": "7/30/2024",
-    "%": "15%",
-    "Industry": "Finance",
-    "Source": "https://www.marketwatch.com/amp/story/nerdwallet-to-cut-15-of-its-workforce-aa1db7c7",
-    "Stage": "Post-IPO",
-    "$ Raised (mm)": "$105",
-    "Country": "United States",
-    "Date Added": "7/31/2024"
-  },
-  {
-    "Company": "Moxion Power",
-    "Location HQ": "SF Bay Area",
-    "# Laid Off": "248",
-    "Date": "7/29/2024",
-    "%": "100%",
-    "Industry": "Energy",
-    "Source": "https://www.sfgate.com/tech/article/moxion-power-shutdown-layoff-huelskamp-19605417.php",
-    "Stage": "Unknown",
-    "$ Raised (mm)": "$124",
-    "Country": "United States",
-    "Date Added": "7/30/2024"
-  },
-  {
-    "Company": "OrCam",
-    "Location HQ": "Jerusalem\nNon-U.S.",
-    "Date": "7/28/2024",
-    "Industry": "Healthcare",
-    "Source": "https://www.calcalistech.com/ctechnews/article/hy0rv6qya",
-    "Stage": "Unknown",
-    "$ Raised (mm)": "$86",
-    "Country": "Israel",
-    "Date Added": "7/29/2024"
-  },
-  {
-    "Company": "Pocket FM",
-    "Location HQ": "Bengaluru\nNon-U.S.",
-    "# Laid Off": "200",
-    "Date": "7/27/2024",
-    "Industry": "Media",
-    "Source": "https://inc42.com/buzz/lightspeed-backed-pocket-fm-fires-around-200-writers/",
-    "Stage": "Series D",
-    "$ Raised (mm)": "$212",
-    "Country": "India",
-    "Date Added": "7/29/2024"
-  },
-  {
-    "Company": "WayCool",
-    "Location HQ": "Chennai\nNon-U.S.",
-    "# Laid Off": "200",
-    "Date": "7/26/2024",
-    "Industry": "Food",
-    "Source": "https://www.moneycontrol.com/technology/not-cool-agritech-startup-waycool-fires-over-200-employees-in-third-round-of-layoffs-in-12-months-article-12778790.html",
-    "Stage": "Unknown",
-    "$ Raised (mm)": "$363",
-    "Country": "India",
-    "Date Added": "7/26/2024"
-  },
-  {
-    "Company": "Webflow",
-    "Location HQ": "SF Bay Area",
-    "Date": "7/25/2024",
-    "%": "8%",
-    "Industry": "Marketing",
-    "Source": "https://webflow.com/blog/restructuring-announcement",
-    "Stage": "Series C",
-    "$ Raised (mm)": "$335",
-    "Country": "United States",
-    "Date Added": "7/25/2024"
-  },
-  {
-    "Company": "Humble Games",
-    "Location HQ": "SF Bay Area",
-    "# Laid Off": "36",
-    "Date": "7/23/2024",
-    "%": "100%",
-    "Industry": "Media",
-    "Source": "https://venturebeat.com/games/humble-games-layoffs-shut-down-ziff-davis/",
-    "Stage": "Acquired",
-    "$ Raised (mm)": "$4",
-    "Country": "United States",
-    "Date Added": "7/29/2024"
-  },
-  {
-    "Company": "Cohere",
-    "Location HQ": "Toronto\nNon-U.S.",
-    "# Laid Off": "20",
-    "Date": "7/23/2024",
-    "%": "5%",
-    "Industry": "AI",
-    "Source": "https://fortune.com/2024/07/23/after-500-million-funding-ai-startup-cohere-layoffs/",
-    "Stage": "Series D",
-    "$ Raised (mm)": "$935",
-    "Country": "Canada",
-    "Date Added": "7/24/2024"
-  },
-  {
-    "Company": "Bluelearn",
-    "Location HQ": "Bengaluru\nNon-U.S.",
-    "Date": "7/22/2024",
-    "%": "100%",
-    "Industry": "Education",
-    "Source": "https://www.moneycontrol.com/technology/elevation-capital-backed-edtech-startup-bluelearn-shuts-down-article-12774167.html#goog_rewarded",
-    "Stage": "Seed",
-    "$ Raised (mm)": "$4",
-    "Country": "India",
-    "Date Added": "7/22/2024"
-  },
-  {
-    "Company": "Magic Leap",
-    "Location HQ": "Miami",
-    "# Laid Off": "75",
-    "Date": "7/19/2024",
-    "Industry": "Consumer",
-    "Source": "https://www.bloomberg.com/news/articles/2024-07-19/magic-leap-cuts-sales-marketing-teams-in-ar-about-face",
-    "Stage": "Series E",
-    "$ Raised (mm)": "$4,100",
-    "Country": "United States",
-    "Date Added": "7/19/2024"
-  },
-  {
-    "Company": "Mercari U.S.",
-    "Location HQ": "SF Bay Area",
-    "Date": "7/19/2024",
-    "%": "50%",
-    "Industry": "Retail",
-    "Source": "https://asia.nikkei.com/Business/Retail/Japan-marketplace-app-Mercari-lays-off-almost-half-its-U.S.-workforce",
-    "Stage": "Subsidiary",
-    "Country": "United States",
-    "Date Added": "7/20/2024"
-  },
-  {
-    "Company": "Amdocs",
-    "Location HQ": "St. Louis",
-    "# Laid Off": "1500",
-    "Date": "7/18/2024",
-    "%": "5%",
-    "Industry": "Support",
-    "Source": "https://www.calcalistech.com/ctechnews/article/skg4nviur",
-    "Stage": "Post-IPO",
-    "Country": "United States",
-    "Date Added": "11/17/2026"
-  },
-  {
-    "Company": "Aqua Security",
-    "Location HQ": "Boston",
-    "# Laid Off": "50",
-    "Date": "7/17/2024",
-    "%": "10%",
-    "Industry": "Security",
-    "Source": "https://www.calcalistech.com/ctechnews/article/rky00s7rd0",
-    "Stage": "Series E",
-    "$ Raised (mm)": "$325",
-    "Country": "United States",
-    "Date Added": "7/18/2024"
   }
 ]

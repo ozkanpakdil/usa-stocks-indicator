@@ -30159,7 +30159,8 @@
     "type": "BUY",
     "issuer": "HONEYWELL AEROSPACE INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "HONA"
    },
    {
     "traded": "2026-09-10",
@@ -30173,7 +30174,8 @@
     "type": "BUY",
     "issuer": "META PlATFORMS INC",
     "amount": "1K–15K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "META"
    },
    {
     "traded": "2026-01-10",
