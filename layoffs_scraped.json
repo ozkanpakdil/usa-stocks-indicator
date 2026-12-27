@@ -1,5 +1,40 @@
 [
   {
+    "Company": "Flash AI",
+    "Location HQ": "Bengaluru\nNon-U.S.",
+    "Date": "12/21/2026",
+    "%": "100%",
+    "Industry": "Retail",
+    "Source": "https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital/",
+    "Stage": "Seed",
+    "$ Raised (mm)": "$12",
+    "Country": "India",
+    "Date Added": "12/23/2026"
+  },
+  {
+    "Company": "Rail Vision",
+    "Location HQ": "Tel Aviv\nNon-U.S.",
+    "Date": "12/21/2026",
+    "Industry": "Transportation",
+    "Source": "https://www.calcalistech.com/ctechnews/article/hjkzdtubqg",
+    "Stage": "Post-IPO",
+    "$ Raised (mm)": "$28",
+    "Country": "Israel",
+    "Date Added": "12/23/2026"
+  },
+  {
+    "Company": "UniUni",
+    "Location HQ": "Vancouver\nNon-U.S.",
+    "Date": "12/21/2026",
+    "%": "100%",
+    "Industry": "Logistics",
+    "Source": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
+    "Stage": "Unknown",
+    "$ Raised (mm)": "$290",
+    "Country": "Canada",
+    "Date Added": "12/23/2026"
+  },
+  {
     "Company": "Beyond Meat",
     "Location HQ": "Los Angeles",
     "# Laid Off": "38",
@@ -12144,42 +12179,6 @@
     "Source": "https://techcrunch.com/2024/08/01/rad-power-bikes-layoffs/",
     "Stage": "Series D",
     "$ Raised (mm)": "$329",
-    "Country": "United States",
-    "Date Added": "8/1/2024"
-  },
-  {
-    "Company": "Bungie",
-    "Location HQ": "Seattle",
-    "# Laid Off": "220",
-    "Date": "7/31/2024",
-    "%": "17%",
-    "Industry": "Consumer",
-    "Source": "https://www.bungie.net/7/en/News/article/newpath",
-    "Stage": "Acquired",
-    "$ Raised (mm)": "$100",
-    "Country": "United States",
-    "Date Added": "8/1/2024"
-  },
-  {
-    "Company": "Delivery Hero",
-    "Location HQ": "Berlin\nNon-U.S.",
-    "# Laid Off": "200",
-    "Date": "7/31/2024",
-    "Industry": "Food",
-    "Source": "https://www.bloomberg.com/news/articles/2024-07-31/delivery-hero-to-combine-european-and-asian-businesses-cut-jobs",
-    "Stage": "Post-IPO",
-    "$ Raised (mm)": "$9,900",
-    "Country": "Germany",
-    "Date Added": "8/6/2024"
-  },
-  {
-    "Company": "Match Group",
-    "Location HQ": "New York City",
-    "Date": "7/31/2024",
-    "%": "6%",
-    "Industry": "Consumer",
-    "Source": "https://techcrunch.com/2024/07/31/match-group-ends-live-streaming-service-layoffs/",
-    "Stage": "Post-IPO",
     "Country": "United States",
     "Date Added": "8/1/2024"
   }

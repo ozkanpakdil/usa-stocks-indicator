@@ -30224,7 +30224,8 @@
     "type": "BUY",
     "issuer": "INTUIT INC",
     "amount": "15K–50K",
-    "ocr": false
+    "ocr": false,
+    "ticker": "INTU"
    },
    {
     "traded": "2026-09-09",
